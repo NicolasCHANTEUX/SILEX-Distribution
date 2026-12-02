@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.1",
+      "publie_le": "2026-12-02T14:54:39Z",
+      "canal": "stable",
+      "notes": "## Lumière du jour et de la nuit\n\n- L'image suit maintenant l'heure en entier : le plein jour est moins éblouissant, la nuit est plus lisible.\n- Le jeu a été réorganisé de l'intérieur pour préparer la suite. Rien ne change dans la façon de jouer.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés. Les sauvegardes de la version 0.1.0 restent lues.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.0",
       "publie_le": "2026-12-02T03:20:37Z",
       "canal": "stable",
