@@ -1,0 +1,4 @@
+# Les fichiers des versions sont envoyés en Releases, pas dans l'historique Git.
+publications/
+# Fichiers de l'essai local (Publication\essayer.ps1)
+essai/
