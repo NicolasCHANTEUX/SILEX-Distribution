@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "articles": [
+    {
+      "id": "premiere-version",
+      "date": "2026-12-01",
+      "titre": "Projet SILEX se télécharge",
+      "resume": "Le prototype s'installe et se met à jour depuis ce launcher. Chaque nouvelle version apparaîtra ici, avec ses notes.",
+      "corps": "Le prototype de **Projet SILEX** s'installe désormais depuis ce launcher.\n\n- Une seule installation : les versions suivantes se téléchargent d'ici, et seul ce qui a changé est retéléchargé.\n- Vos réglages et vos sauvegardes sont conservés d'une version à l'autre.\n- Les notes de chaque version sont dans l'onglet « Notes de mise à jour »."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "versions": [
+    {
+      "version": "0.1.0",
+      "publie_le": "2026-12-02T03:20:37Z",
+      "canal": "stable",
+      "notes": "## Première version distribuée\n\nLe prototype de Projet SILEX, tel qu'il se joue aujourd'hui.\n\n- Le site hydroélectrique : l'atelier de maintenance, le barrage, la vallée et le village.\n- Le robot de maintenance : conduite sur chenilles, châssis suspendu, tête autonome, bras, tête et chenilles escamotables.\n- Le cycle du jour et de la nuit, la météo, le vent dans la végétation.\n- La mini-map radar et les phares pour la nuit.\n- La scène d'ouverture : le réveil du robot.\n\n### À savoir\n\n- C'est une version de travail : le contenu change d'une version à l'autre.\n- Les réglages graphiques se trouvent dans le menu Paramètres du jeu.\n"
+    }
+  ]
+}
