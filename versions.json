@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.2",
+      "publie_le": "2026-12-02T23:43:33Z",
+      "canal": "stable",
+      "notes": "## Sauvegardes plus sûres\n\n- Une sauvegarde abîmée ne fait plus perdre la copie de secours : le jeu la garde, et met le fichier abîmé de côté.\n- Une sauvegarde écrite par une version plus récente du jeu n'est plus jamais écrasée : mettez le jeu à jour pour la\n  retrouver.\n- Le jeu a de nouveau été vérifié et consolidé de l'intérieur. Rien ne change dans la façon de jouer.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.1",
       "publie_le": "2026-12-02T14:54:39Z",
       "canal": "stable",
