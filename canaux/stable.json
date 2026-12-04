@@ -1,17 +1,17 @@
 {
   "format": 1,
   "canal": "stable",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "manifeste": {
     "urls": [
-      "https://github.com/NicolasCHANTEUX/SILEX-Distribution/releases/download/jeu-v0.1.2/manifeste.json"
+      "https://github.com/NicolasCHANTEUX/SILEX-Distribution/releases/download/jeu-v0.1.3/manifeste.json"
     ],
-    "sha256": "b25688e01fdc3cfc2feec9413d85bca46297ca4b4594fec86502da12b3a579e8",
-    "taille": 79686
+    "sha256": "031943b888befc83d2fd51d3aa32be2856a5c68fddfac14fbef03837b78ddf80",
+    "taille": 80238
   },
   "signature": {
     "urls": [
-      "https://github.com/NicolasCHANTEUX/SILEX-Distribution/releases/download/jeu-v0.1.2/manifeste.json.sig"
+      "https://github.com/NicolasCHANTEUX/SILEX-Distribution/releases/download/jeu-v0.1.3/manifeste.json.sig"
     ]
   }
 }

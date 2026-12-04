@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.3",
+      "publie_le": "2026-12-04T00:56:39Z",
+      "canal": "stable",
+      "notes": "## Première mission : « Réinitialisation énergétique »\r\n\r\n- Le réveil du robot a été refait : on le vit à travers ses yeux (calibration, autodiagnostic, alerte d'énergie,\r\n  analyse de l'atelier), puis la caméra recule jusqu'au jeu et l'affichage du robot se construit.\r\n- La première mission se joue de bout en bout : trouver une source d'alimentation, comprendre la panne, remettre\r\n  l'installation en état, rétablir le courant dans l'atelier, puis recharger le robot.\r\n- Inspecter un équipement : s'en approcher, le regarder, puis **E**. Le robot l'examine et note ce qu'il a observé.\r\n- Le journal de mission (**J**) garde les objectifs, les observations et les hypothèses du robot.\r\n- Quelques indications discrètes rappellent les commandes au début, puis disparaissent une fois le geste acquis. Les\r\n  touches affichées sont celles de votre clavier, et vos propres touches si vous les avez changées.\r\n\r\n### À savoir\r\n\r\n- Vos sauvegardes et vos réglages sont conservés.\r\n- C'est une version de travail : le contenu change d'une version à l'autre.\r\n"
+    },
+    {
       "version": "0.1.2",
       "publie_le": "2026-12-02T23:43:33Z",
       "canal": "stable",
