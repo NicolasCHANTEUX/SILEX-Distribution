@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.4",
+      "publie_le": "2026-12-04T23:09:00Z",
+      "canal": "stable",
+      "notes": "## Des corneilles dans la vallée, un nouveau rythme du jour\n\n- Des corneilles vivent maintenant sur le site : une bande autour du village, une autre autour de l'atelier, de l'usine\n  et du barrage. Elles volent, se posent au sol, sur les câbles, les branches, la cime des arbres et les toits, et\n  marchent au sol.\n- Une nouvelle partie commence le matin : le soleil monte, et toute la journée est devant vous.\n- L'aube et le crépuscule passent plus vite : quarante secondes chacun.\n- La lune a sa propre course : elle se lève avant la tombée de la nuit et reste haute jusqu'à l'aube. La nuit est\n  rarement noire.\n- Le soleil traverse le ciel dans l'autre sens : le soir, la vallée est à contre-jour.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.3",
       "publie_le": "2026-12-04T00:56:39Z",
       "canal": "stable",
