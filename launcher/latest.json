@@ -1,0 +1,11 @@
+{
+  "notes": "## Launcher 2.0 : il se met à jour seul et vous prévient en cas de problème\n\n- Le launcher se met désormais à jour tout seul : plus besoin de télécharger un nouvel installateur.\n- Si une version du jeu pose problème, le launcher vous prévient, et peut vous ramener à une version sûre.\n- Nouvelle page « Versions » : installer une version précise du jeu, ou rester sur celle que vous préférez.\n- Vos parties sont copiées et vérifiées avant tout changement de version qui pourrait les abîmer ; Paramètres →\n  Sauvegardes permet de les restaurer.\n- Paramètres : place occupée sur le disque, et un rapport de diagnostic à créer et à transmettre vous-même si le jeu\n  plante (rien n'est jamais envoyé sans vous).\n\n### À savoir\n\n- Le jeu installé, vos parties et vos réglages sont conservés.",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN2xEeTgvM3NXWUVkZU9FeXY4S1hwTHU5dFBFY05IeDUrcUtxN1lHVU1CcXJrb01mbFlXa2o4S0RINVJjc0NwZVV2VDAzQVdDQ3hCT1BEcWt6ZjYxRkx1V3AzakZXb0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg0NzYzCWZpbGU6U0lMRVggTGF1bmNoZXJfMi4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMC4wCjNUVEo5Nk5YUnRFR2ZiZVJmLzNsMHJ1SE03OFF1aWRGMXFGdlRpWHF6Zk1sOENvYUZ3RjNZWTRMZTdJcU9YV210NUNDa1dOMUdaZ2FlRTl5Y3ozNkJRPT0K",
+      "url": "https://github.com/NicolasCHANTEUX/SILEX-Distribution/releases/download/launcher-v2.0.0/SILEX-Launcher_2.0.0_x64-setup.exe"
+    }
+  },
+  "pub_date": "2026-12-05T15:32:43Z",
+  "version": "2.0.0"
+}
