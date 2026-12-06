@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.5",
+      "publie_le": "2026-12-06T20:46:17Z",
+      "canal": "stable",
+      "notes": "## La météo, de nouveaux oiseaux et la recharge à la borne\n\n- Le temps change de lui-même : ciel dégagé, voilé ou couvert, pluie, orages avec éclairs et tonnerre, brouillard. Les\n  averses traversent la vallée, les nuages font passer leur ombre sur le sol, le sol se mouille et des flaques se\n  forment. On peut se mettre à l'abri de la pluie.\n- La lumière est plus douce et plus juste : elle rebondit sur les surfaces, et les yeux s'habituent quand on passe de\n  l'extérieur à un intérieur.\n- La rivière et le lac ont été repris : bancs de galets, un gué que le robot peut traverser, des rives plus naturelles.\n- De nouveaux oiseaux : des rougegorges près des buissons du village et de l'atelier, des hirondelles qui chassent en\n  vol, un aigle royal et des canards colverts. Les corneilles ont maintenant leurs cris et le bruit de leurs ailes.\n- Pendant une inspection, le robot peut sortir un scanner optique qui balaie la pièce de sa grille de lumière.\n- Le robot se recharge lui-même à la borne de l'atelier : il prend la fiche dans son support, ouvre sa prise, branche,\n  recharge, puis débranche et range la fiche. On peut l'arrêter à tout moment.\n- Si le robot est coincé, « Débloquer SILEX » dans le menu pause le replace à un endroit sûr et proche.\n- « Signaler un problème », dans le menu pause, prépare un rapport (votre description, deux captures, le contexte du\n  jeu) dans le dossier du jeu, sur votre ordinateur. Rien n'est envoyé.\n- La partie est enregistrée quand vous quittez le jeu, et régulièrement pendant la partie.\n- L'écran « Crédits » cite les auteurs des sons d'oiseaux.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.4",
       "publie_le": "2026-12-04T23:09:00Z",
       "canal": "stable",
