@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.9",
+      "publie_le": "2026-12-07T19:48:20Z",
+      "canal": "stable",
+      "notes": "## Nouveau : l'atelier de maintenance\r\n\r\n- Dans l'atelier, approchez-vous de l'établi du mur du fond : « Accéder à l'atelier ». SILEX va lui-même à son poste\r\n  et la caméra glisse vers lui. Le panneau de maintenance apparaît alors, sans écran de chargement.\r\n- Cinq catégories d'équipements : bras et manipulateurs, locomotion et pistons, capteurs et scanner, énergie et\r\n  alimentation, outils et modules. Chaque équipement a sa fiche : son état, son rôle et les valeurs relevées sur\r\n  SILEX à cet instant.\r\n- Un hologramme de SILEX montre où se trouve chaque équipement. La pièce choisie s'allume aussi sur le robot.\r\n- « Tester » fait fonctionner un équipement sous vos yeux : bras, pinces, chenilles, pistons, tête, scanner et prise\r\n  de recharge. SILEX reprend ensuite sa position de départ.\r\n- Tout se fait à la souris ou avec vos touches. La touche de pause quitte l'atelier.\r\n- Pour l'instant, l'atelier permet de consulter et de tester. Installer ou changer un équipement viendra plus tard.\r\n\r\n### À savoir\r\n\r\n- Vos sauvegardes et vos réglages sont conservés.\r\n- C'est une version de travail : le contenu change d'une version à l'autre.\r\n"
+    },
+    {
       "version": "0.1.8",
       "publie_le": "2026-12-07T13:33:04Z",
       "canal": "stable",
