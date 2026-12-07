@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.8",
+      "publie_le": "2026-12-07T13:33:04Z",
+      "canal": "stable",
+      "notes": "## La première mission ne peut plus se bloquer\n\n- Arrêter la recharge à la borne juste avant le plein n'empêche plus de finir la mission : la borne propose de nouveau\n  la recharge.\n- Quand une recharge échoue, SILEX dit pourquoi, et le nouvel essai part d'un autre endroit.\n- SILEX ne fait plus de geste à distance : s'il n'atteint pas l'équipement, il le dit au lieu d'agir quand même.\n\n## SILEX explique ce qu'il ne peut pas faire\n\n- Une action connue mais encore impossible apparaît grisée, et la touche dit pourquoi au lieu de relancer une\n  inspection.\n- Un objectif « En attente » dit ce qui lui manque.\n- Les phrases de SILEX ne disent plus que ce qu'il a constaté, sans hypothèse.\n\n## Une interface plus calme\n\n- Au réveil, l'écran est sobre : le journal s'ouvre à la première découverte, la mini-carte au premier déplacement, et\n  le tutoriel ne parle que si vous hésitez.\n- La progression de la mission est découpée en segments et ne recule plus quand un nouvel objectif apparaît.\n- Le journal complet se consulte depuis la pause.\n- Les phrases de SILEX restent le temps d'être lues ; nouveau réglage « Vitesse de lecture » (Accessibilité).\n- Les invitations ne traversent plus les murs.\n- Pendant une analyse, la caméra se décale quand SILEX cache l'objet analysé.\n\n## Des réparations plus crédibles\n\n- SILEX nettoie les panneaux solaires rangée par rangée, en les longeant.\n- Il répare la liaison en raccordant le câble à l'endroit de la coupure.\n- Le voyant de la liaison suit le soleil : vert en plein jour, ambre par faible lumière, éteint la nuit.\n\n## Une aide si vous êtes perdu\n\n- Seulement si la mission n'avance plus depuis plusieurs minutes : le voyant de l'équipement à voir pulse, puis un\n  repère apparaît sur la mini-carte, puis SILEX le rappelle. Réglage « Indices » : désactivés, discrets ou normaux.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.7",
       "publie_le": "2026-12-07T06:34:35Z",
       "canal": "stable",
