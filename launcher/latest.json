@@ -1,11 +1,11 @@
 {
-  "notes": "## Launcher 2.1 : plus sûr, plus léger, et le jeu peut changer de disque\n\n- Nouveau : Paramètres → « Déplacer… » déplace le jeu vers un autre dossier ou un autre disque, sans rien\n  retélécharger. Si le déplacement est interrompu, il reprend ou s'annule proprement au démarrage suivant.\n- Vos parties sont mieux protégées : une partie illisible n'est plus jamais prise pour une partie absente, et une\n  restauration se fait en entier ou pas du tout, même si le launcher est coupé au milieu.\n- Le jeu n'est lancé que si ses fichiers sont intacts ; sinon, le launcher propose de le réparer.\n- Le launcher sollicite beaucoup moins le processeur pendant qu'il est affiché.\n- Une nouvelle version du jeu ne s'installe qu'avec des informations récentes et vérifiées ; jouer à la version déjà\n  installée reste toujours possible, même hors ligne.\n\n### À savoir\n\n- Le jeu installé, vos parties et vos réglages sont conservés.",
+  "notes": "## Launcher 2.1.1 : plus robuste quand quelque chose est interrompu\r\n\r\n- Si une restauration de vos sauvegardes a été interrompue (coupure, plantage), le launcher le dit, propose\r\n  « Réessayer la récupération », et ne lance pas le jeu tant que vos parties ne sont pas remises en place.\r\n- Le lancement du jeu est vérifié jusqu'au dernier moment : une version retirée entre-temps ne démarre plus, et deux\r\n  clics rapprochés ne lancent jamais le jeu deux fois.\r\n- Un déplacement du jeu vers un autre disque reconnaît ses propres dossiers : si un disque change de lettre pendant\r\n  l'opération, aucune autre installation n'est prise pour la vôtre ni effacée.\r\n- Les versions déconseillées ou retirées restent connues même si les fichiers du launcher sont abîmés.\r\n\r\n### À savoir\r\n\r\n- Le jeu installé, vos parties et vos réglages sont conservés.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN2xEeTgvM3NXWUNtMGoyZHYrQllkNHZUSzNtUDJ3RmxweDE4dVFxZTJScEIrSEJqcHM5VjA3ekE5UDRKS3BxeTMrMUJoODArbWMzS2w2VitYUnJNUUtoVU1oMGgxOHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTIyMTE2CWZpbGU6U0lMRVggTGF1bmNoZXJfMi4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4wCjVKSlM4aldSTThsTnpzamlPZms1OXNnMU9LV2FlRlZFa25uM2d3VGpkSElIaDZuS1hNempVTjVpL3ZRRVRCeW9aODZXc2dPMjB6STAwc09obU5MVUN3PT0K",
-      "url": "https://github.com/NicolasCHANTEUX/SILEX-Distribution/releases/download/launcher-v2.1.0/SILEX-Launcher_2.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN2xEeTgvM3NXWUxJMVU0SldGKzNqWklqSUt6aTdsUnpZdDJBSnFiY3hVMFZXdFQ4UWZoNUxUblF3cFFlKy9PaWQzQ1J2NmVCeFpmNlh6d2l3RGE4RklheXRuSkFtaFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYzMTY5CWZpbGU6U0lMRVggTGF1bmNoZXJfMi4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xCjdVLzR2VW5xTmJ1OEZaN3pFZVJaNHVhK0gxS2NXVzMwaTAyZllkWlprejMxQzQ2SytZRUlCQWUvRUhqNGxoWFhLNEZMTGI5N3hYR20rMTBiNlJWS0N3PT0K",
+      "url": "https://github.com/NicolasCHANTEUX/SILEX-Distribution/releases/download/launcher-v2.1.1/SILEX-Launcher_2.1.1_x64-setup.exe"
     }
   },
-  "pub_date": "2026-12-06T01:55:16Z",
-  "version": "2.1.0"
+  "pub_date": "2026-12-07T17:06:10Z",
+  "version": "2.1.1"
 }
