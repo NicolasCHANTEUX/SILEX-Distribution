@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.7",
+      "publie_le": "2026-12-07T06:34:35Z",
+      "canal": "stable",
+      "notes": "## Des oiseaux plus à l'aise près du décor\n\n- Les oiseaux ne s'enfoncent plus dans les parois : l'hirondelle qui longe la pile du barrage s'en écarte maintenant,\n  même au moment de s'envoler.\n- Les oiseaux qui viennent boire se posent au niveau de la flaque, et plus sur une pierre ou un objet qui la domine.\n- L'aigle et l'hirondelle ne passent plus des heures à se lisser les plumes : ils alternent avec le repos.\n\n## Vos rapports et vos plantages ne disent plus votre nom\n\n- Après « Signaler un problème », le message qui dit où le rapport est enregistré n'affiche plus le chemin complet,\n  qui contenait le nom de votre compte Windows : il montre `%LOCALAPPDATA%\\SILEX\\…`. Le bouton « Ouvrir le dossier »\n  ouvre toujours le bon dossier.\n- Si le jeu plante, la cause qu'il enregistre ne contient plus ni le nom de votre compte, ni celui de votre ordinateur.\n- Un rapport interrompu par un plantage pendant son enregistrement ne laisse plus de fichier inachevé : il est effacé\n  au démarrage suivant.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.6",
       "publie_le": "2026-12-06T23:34:46Z",
       "canal": "stable",
