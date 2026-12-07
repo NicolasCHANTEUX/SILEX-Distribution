@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.6",
+      "publie_le": "2026-12-06T23:34:46Z",
+      "canal": "stable",
+      "notes": "## Le scanner et la recharge à la borne, pour de bon\n\nLa 0.1.5 annonçait le scanner optique et la recharge à la borne, mais leurs pièces n'étaient pas parties avec le jeu.\nElles y sont maintenant :\n\n- Pendant une inspection (touche E sur un équipement), le robot ouvre sa trappe, sort son scanner optique et projette\n  sur l'équipement une grille de lumière qui en épouse les surfaces, avec de fins rayons, puis range le module.\n- À la borne de l'atelier, « Se recharger » : le robot prend la fiche dans son support avec sa pince, ouvre le capuchon\n  de sa prise, branche le câble, se recharge, puis débranche et range la fiche. On peut l'arrêter à tout moment.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.5",
       "publie_le": "2026-12-06T20:46:17Z",
       "canal": "stable",
