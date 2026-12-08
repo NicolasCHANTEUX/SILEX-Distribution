@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.11",
+      "publie_le": "2026-12-08T18:52:00Z",
+      "canal": "stable",
+      "notes": "## Nouveau : réparer le coffret de liaison\n\n- SILEX répare le coffret électrique de ses propres pinces : il ouvre la porte, remet en place le connecteur de\n  sortie, referme, verrouille, puis bascule le sectionneur. La pièce défectueuse apparaît en rouge au scan.\n- Une porte restée entrouverte, quel que soit son angle, est reprise sans échec ; une intervention impossible est\n  refusée avant de toucher au coffret.\n\n## Amélioré\n\n- **Recharge plus vive** : brancher et débrancher la fiche va deux fois plus vite, et le robot part de là où il est\n  au lieu de revenir à une place fixe.\n- **Caméra** : le regard va librement du sol jusqu'au ciel ; elle ne traverse plus les auvents, les toits ni les\n  façades.\n- **L'eau du barrage** : courant de la rivière, chute du déversoir, bassin d'écume et embruns refaits.\n- **Météo** : averses, orages et brumes se voient au loin ; le sol garde la pluie là où il a plu, et le robot\n  mouillé sèche à l'abri. L'éblouissement et le brouillard trop blanc sont atténués.\n- **Matières du monde** : le sol, la roche et les murs ne montrent plus de motif qui se répète ; galets sur les\n  berges.\n- **Atelier** : les tests de maintenance donnent leur vraie cause, l'hologramme est plus stable.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.10",
       "publie_le": "2026-12-08T02:20:16Z",
       "canal": "stable",
