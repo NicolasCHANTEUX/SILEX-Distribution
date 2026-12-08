@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.10",
+      "publie_le": "2026-12-08T02:20:16Z",
+      "canal": "stable",
+      "notes": "## Corrigé : la pluie se voit\r\n\r\n- La pluie faible (la bruine des ciels couverts) se voit maintenant : des gouttes fines et clairsemées, là où\r\n  on l'entendait sans rien voir. La pluie moyenne est aussi plus nette ; l'averse ne change presque pas.\r\n- Le bruit de la pluie commence avec elle : une simple trace de pluie, invisible, ne s'entend plus comme une\r\n  averse.\r\n\r\n### À savoir\r\n\r\n- Vos sauvegardes et vos réglages sont conservés.\r\n- C'est une version de travail : le contenu change d'une version à l'autre.\r\n"
+    },
+    {
       "version": "0.1.9",
       "publie_le": "2026-12-07T19:48:20Z",
       "canal": "stable",
