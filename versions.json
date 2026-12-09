@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.12",
+      "publie_le": "2026-12-09T19:04:05Z",
+      "canal": "stable",
+      "notes": "## Nouveau : Mission 02 — Au-delà du silence\n\n- Une fois l'atelier remis sous tension, ses équipements de communication se réveillent en partie… et quelque chose\n  se fait entendre. À vous d'aller voir de quoi il s'agit.\n\n## Nouveau : le monde s'entend\n\n- **L'eau** : on entend la rivière avant de la voir, le courant, le seuil et la chute du déversoir.\n- **La météo** : vent, pluie et tonnerre enregistrés, qui suivent le temps qu'il fait là où se trouve SILEX ; la\n  pluie sonne autrement sous un toit.\n- **Les chenilles** : le bruit change avec le sol (terre, gravier, herbe, boue, métal, eau), avec la vitesse, les\n  virages et les chutes.\n- **Les installations** : coffret, recharge, disjoncteur, relais et néons à la remise sous tension, tôles qui\n  vibrent au vent.\n\n## Amélioré\n\n- **Météo** : des averses courtes passent et laissent revenir le soleil ; des orages isolés se forment au loin. La\n  végétation et l'eau bougent selon le vent de leur propre lieu. Un sol mouillé reste humide sous un abri, puis\n  sèche.\n- **Robot mouillé** : SILEX garde la trace de la pluie et sèche peu à peu ; une chenille qui traverse une flaque\n  projette de l'eau de son seul côté.\n- **Panneaux solaires** : un panneau à l'ombre d'un nuage produit moins qu'un panneau au soleil.\n- **Eau** : la chute et l'écume sont plus naturelles, et les rochers proches de l'eau paraissent mouillés.\n- **Matières** : vrai bois pour les planches du village et de l'atelier, écorce qui se mouille sous la pluie, mur du\n  village achevé.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.11",
       "publie_le": "2026-12-08T18:52:00Z",
       "canal": "stable",
