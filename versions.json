@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.13",
+      "publie_le": "2026-12-10T14:05:06Z",
+      "canal": "stable",
+      "notes": "## Nouveau : le suivi des missions\n\n- **Objectifs à l'écran** : le bandeau replié montre les objectifs en cours de la mission suivie, plusieurs à la fois,\n  avec leur avancement (« 2/3 ») ; déplié (touche J), il donne le détail de la mission.\n- **Journal des missions** en plein écran sur la touche **M** : les missions rangées en six catégories (histoire,\n  monde, instantanées, quotidiennes, hebdomadaires, annexes), leur détail, et « Suivre cette mission » pour choisir\n  celle que l'écran affiche.\n\n## Amélioré : la transmission\n\n- **Elle s'entend mieux** : une signature sonore plus nette et un mixage revu, qui la font ressortir de l'ambiance de\n  l'atelier, même de loin ou par mauvais temps.\n- **Elle revient** régulièrement, toutes les 15 minutes, tant que SILEX n'en a pas tiré tout ce qu'il peut.\n- Le système embarqué y réagit de manière plus juste, et une interruption (coupure, sauvegarde rechargée) ne fait\n  plus rien perdre de ce qui a été constaté.\n- Le module défectueux se repère plus facilement.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.12",
       "publie_le": "2026-12-09T19:04:05Z",
       "canal": "stable",
