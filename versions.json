@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.14",
+      "publie_le": "2026-12-14T22:11:05Z",
+      "canal": "stable",
+      "notes": "## Nouveau : jouer à la manette\n\n- **SILEX se conduit à la manette** : stick gauche analogique pour avancer et tourner, stick droit pour la caméra.\n- **Les menus se parcourent à la manette**, et les touches affichées à l'écran suivent le dernier périphérique utilisé\n  (clavier ou manette).\n- La disposition des commandes de la manette se règle dans les Paramètres.\n\n## Nouveau : la centrale hydroélectrique\n\n- **L'usine se visite de bout en bout** : galeries, monte-charge, salle de commande avec son synoptique et son terminal\n  de supervision.\n- **Le groupe 1 se remet en état** par une suite de réparations, jusqu'à son redémarrage.\n- Pont roulant pilotable, vibrations et sons des machines, bâtiments annexes.\n\n## Nouveau : un monde qui réagit\n\n- **Plus de 300 objets du décor sont désormais physiques** : bidons, caisses, palettes, pneus, outils, canettes,\n  salons de jardin… SILEX peut les pousser, les faire tomber, et ils gardent leur place d'une sauvegarde à l'autre.\n- **Adhérence des chenilles** : SILEX gravit les pentes jusqu'à 45°, glisse au-delà, et longe les parois sans\n  à-coups.\n- **Bords du monde** : le monde jouable a désormais des limites nettes, signalées à l'approche.\n\n## Amélioré\n\n- **Le barrage et la rivière** : rives raccordées, ouvrages patinés, végétation qui reprend ses droits.\n- **Le feuillage** ne scintille plus au vent : chaque feuille bouge à son rythme.\n- **Le suivi et le journal des missions** : mieux lisibles de la 720p à la 4K et sur écran large.\n- Les hirondelles se posent sur les toits sans se coincer le long des parapets.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.13",
       "publie_le": "2026-12-10T14:05:06Z",
       "canal": "stable",
