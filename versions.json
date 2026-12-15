@@ -2,6 +2,12 @@
   "format": 1,
   "versions": [
     {
+      "version": "0.1.15",
+      "publie_le": "2026-12-15T20:35:32Z",
+      "canal": "stable",
+      "notes": "## Nouveau : la vallée et le barrage redessinés\n\n- **La vallée prend du relief** : cirque montagneux, crêtes sculptées en aval, versants boisés, et une rivière qui\n  serpente entre ses bois de berge.\n- **La rive ouest** se couvre d'éboulis, de vires rocheuses et d'arbres pionniers.\n- **Un belvédère** prolonge le trottoir de la crête du barrage, à l'ouest.\n- **Le parement du barrage** porte les traces de ruissellement de ses joints et de ses drains.\n- **La tour de la rive ouest** est rebâtie : façades, paliers et machinerie.\n- **Le pont de la cour** laisse place à deux travées à arches métalliques.\n\n## Nouveau : la centrale et l'entrepôt rebâtis\n\n- **Façades, galerie et fronton de la centrale** recomposés ; la halle des machines s'organise autour de ses deux\n  groupes et de sa vigie.\n- **La salle de conduite** est rééquipée autour du synoptique, et les tubes du poste de conduite affichent l'état réel\n  du groupe 1.\n- **La halle de maintenance** reçoit sa coursive et son pont roulant ; une voie de montage s'ouvre par deux vantaux\n  télescopiques.\n- **L'entrepôt** retrouve ses verrières, ses façades et son quai.\n\n## Amélioré\n\n- Le pont roulant vérifie que la charge est bien posée avant de la lâcher.\n- Les objets déplacés puis ramenés à leur place sont bien retenus d'une sauvegarde à l'autre.\n- La copie de secours des sauvegardes est mieux protégée.\n- Le lierre et les perchoirs des oiseaux suivent les nouveaux ouvrages.\n\n### À savoir\n\n- Vos sauvegardes et vos réglages sont conservés.\n- C'est une version de travail : le contenu change d'une version à l'autre.\n"
+    },
+    {
       "version": "0.1.14",
       "publie_le": "2026-12-14T22:11:05Z",
       "canal": "stable",
